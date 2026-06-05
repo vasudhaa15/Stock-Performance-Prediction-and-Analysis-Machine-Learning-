@@ -2,12 +2,7 @@
 
 This project analyzes Amazon (AMZN) stock performance using machine learning techniques to understand historical trends, assess investment risk, and predict future stock prices. The study uses historical stock market data from Yahoo Finance and evaluates multiple ML  models to identify the most accurate approach for stock price forecasting
 
-## 👥 Team Members
 
-- Mahalakshmi Nekkanti (U98024085)
-- Vasudhaa Chowdary Nekkanti (U63568266)
-
-**Faculty Guide:** Professor Abdallah Musmar
 
 ---
 
